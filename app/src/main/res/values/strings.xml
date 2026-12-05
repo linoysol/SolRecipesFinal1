@@ -1,3 +1,56 @@
 <resources>
-    <string name="app_name">SolRecipesFinal1</string>
+    <!-- שם האפליקציה שיופיע במכשיר -->
+    <string name="app_name">מתכוני סול</string>
+
+    <!-- מחרוזות עבור עמוד ההתחברות (MainActivity) -->
+    <string name="welcome_title">ברוכים הבאים!</string>
+    <string name="welcome_subtitle">כל המתכונים הכי שווים במקום אחד. יאללה, למטבח!</string>
+    <string name="username_hint">שם משתמש</string>
+    <string name="password_hint">סיסמה</string>
+    <string name="login_button_text">התחברות</string>
+    <string name="no_account_question">אין לך משתמש?</string>
+     protocol<string name="register_link_text">להרשמה לחץ כאן</string>
+
+    <!-- מחרוזות עבור עמוד ההרשמה (RegisterActivity) -->
+    <string name="register_title">הרשמה למערכת</string>
+    <string name="register_subtitle">מלאו את הפרטים כדי ליצור חשבון חדש</string>
+    <string name="full_name_hint">שם מלא</string>
+    <string name="email_hint">דואר אלקטרוני (מייל)</string>
+    <string name="phone_hint">מספר טלפון</string>
+    <string name="gender_title">מגדר:</string>
+    <string name="gender_female">נקבה</string>
+    <string name="gender_male">זכר</string>
+    <string name="gender_other">אחר</string>
+    <string name="register_button_text">הרשמה</string>
+    <string name="already_have_account_question">יש לך כבר משתמש?</string>
+    <string name="login_link_text">להתחברות לחץ כאן</string>
+
+    <!-- מחרוזות עבור עמוד הבית (HomeActivity) -->
+    <string name="greeting_format">שלום, %1$s</string>
+    <string name="home_subtitle">מה בא לך לבשל או לאפות היום?</string>
+    <string name="search_recipes_hint">חפשי מתכון, מצרך או קטגוריה...</string>
+    <string name="featured_recipes_title">רעיונות למתכונים</string>
+    <string name="quick_actions_title">כלים מהירים</string>
+    <string name="action_timer">טיימר אפייה</string>
+    <string name="action_conversions">דפי המרות</string>
+
+    <!-- מתכוני עזר לדוגמה עבור הבסיס לעמוד הבית -->
+    <string name="sample_recipe_1">עוגת שוקולד חמה</string>
+    <string name="sample_recipe_1_desc">מתכון קל ומהיר לקינוח מושלם</string>
+    <string name="sample_recipe_2">פסטה ברוטב שמנת</string>
+    <string name="sample_recipe_2_desc">ארוחת ערב איטלקית מפנקת</string>
+    <string name="sample_recipe_3">מאפינס אוכמניות</string>
+    <string name="sample_recipe_3_desc">מתאים לצד הקפה של הבוקר</string>
+
+    <!-- מחרוזות הודעות שגיאה והתראות -->
+    <string name="error_required_field">שדה חובה</string>
+    <string name="error_invalid_email">כתובת מייל לא תקינה</string>
+    <string name="error_invalid_phone">מספר טלפון לא תקין (10 ספרות)</string>
+    <string name="error_gender_required">נא לבחור מגדר</string>
+    <string name="registration_success">ההרשמה בוצעה בהצלחה!</string>
+    <string name="login_success">התחברת בהצלחה!</string>
+
+    <!-- תיאורי אייקונים לנגישות -->
+    <string name="logo_description">לוגו האפליקציה</string>
+    <string name="recipe_image_desc">תמונת מתכון</string>
 </resources>

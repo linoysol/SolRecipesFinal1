@@ -11,6 +11,8 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.SolRecipesFinal1">
+
+        <!-- מסך ההתחברות הראשי (MainActivity) - הנפתח מיד בכניסה לאפליקציה -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -21,6 +23,19 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- מסך ההרשמה (RegisterActivity) -->
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- עמוד הבית (HomeActivity) - נפתח לאחר התחברות מוצלחת -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
     </application>
 
 </manifest>

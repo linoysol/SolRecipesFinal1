@@ -1,5 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- פלטת צבעים בגווני ורוד חמימים עם נגיעות של חום -->
+
+    <!-- צבע ורוד ראשי - משמש לכפתורים ראשיים ואלמנטים מודגשים -->
+    <color name="pink_primary">#B65A7A</color>
+
+    <!-- ורוד כהה - משמש למצבי לחיצה ולכותרות מודגשות -->
+    <color name="pink_primary_dark">#D17C8E</color>
+
+    <!-- ורוד רך/בהיר - משמש לרקעים משניים ולכרטיסיות -->
+    <color name="pink_soft">#F7D1D6</color>
+
+    <!-- ורוד פסטל עדין מאוד - משמש כרקע ראשי לכל מסכי האפליקציה -->
+    <color name="pink_background">#FFF5F7</color>
+
+    <!-- צבע חום חמים - משמש לכפתורים משניים, אייקונים וטקסטים מודגשים בחום -->
+    <color name="brown_primary">#5D4037</color>
+
+    <!-- חום כהה - משמש לטקסט ראשי שיהיה קריא ונעים לעין -->
+    <color name="brown_dark">#3E2723</color>
+
+    <!-- חום בהיר/אדמה - משמש למסגרות של שדות קלט ולפסים מפרידים -->
+    <color name="brown_light">#D7CCC8</color>
+
+    <!-- חום רך/בינוני - משמש לטקסט משני והסברים -->
+    <color name="brown_accent">#8D6E63</color>
+
+    <!-- צבע אדום להודעות שגיאה (שדה חובה) -->
+    <color name="error_red">#D32F2F</color>
+
+    <!-- צבעים בסיסיים -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
 </resources>

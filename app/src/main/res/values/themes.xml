@@ -1,8 +1,20 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+    <!-- ערכת הנושא הבסיסית של האפליקציה בודקת צבעים חמימים -->
     <style name="Base.Theme.SolRecipesFinal1" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <!-- הצבע הראשי של האפליקציה - ורוד חם -->
+        <item name="colorPrimary">@color/pink_primary</item>
+        <item name="colorPrimaryVariant">@color/pink_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- הצבע המשני של האפליקציה - חום חמים -->
+        <item name="colorSecondary">@color/brown_primary</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- צבע הרקע של כל המסכים - ורוד בהיר ונעים -->
+        <item name="android:windowBackground">@color/pink_background</item>
+
+        <!-- צבע שגיאה - אדום -->
+        <item name="colorError">@color/error_red</item>
     </style>
 
     <style name="Theme.SolRecipesFinal1" parent="Base.Theme.SolRecipesFinal1" />
